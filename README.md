@@ -15,6 +15,12 @@ No ar em https://playbook-content-radar.vercel.app. O código do app fica na pas
 
 > Nos prints, posts de outros criadores aparecem borrados.
 
+## Veja funcionando
+
+O Victor entra pelo perfil dele, vota numa ideia do feed com um motivo e um comentário, marca outra como "Talvez" e passa pelo calendário editorial, pelas métricas e pelas metas. Gravado no app em produção com as gravações no banco bloqueadas: nenhum voto de teste entrou no Supabase. Os posts de outros criadores aparecem borrados.
+
+![Votando ideias e navegando pelo calendário, métricas e metas](docs/images/gifs/votar-ideias.gif)
+
 ## Como funciona
 
 Cada pessoa do time entra pelo próprio perfil e vê um menu diferente:
