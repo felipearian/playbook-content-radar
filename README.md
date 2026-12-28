@@ -21,6 +21,10 @@ O Victor entra pelo perfil dele, vota numa ideia do feed com um motivo e um come
 
 ![Votando ideias e navegando pelo calendário, métricas e metas](docs/images/gifs/votar-ideias.gif)
 
+Na Sala de produção, os agentes do OpenBot (Showrunner, Carrossel Twitter, Cheat Sheet, Segundo Cérebro e outros) entregam roteiros, carrosséis, posts e capas, e o Victor revisa cada um: vê a prévia, escolhe a capa e aprova, pede ajuste ou reprova. Gravado no modo demonstração do app (`npm run dev` com `?demo=bots`), com dados falsos e sem chamar o Supabase.
+
+![Sala de produção: carrossel do bot, capas, transacional, cheat sheet e Segundo Cérebro](docs/images/gifs/sala-de-producao.gif)
+
 ## Como funciona
 
 Cada pessoa do time entra pelo próprio perfil e vê um menu diferente:
